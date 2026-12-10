@@ -37,6 +37,7 @@ Thumbs.db
 # Datasets & Local Data
 # ----------------------------
 dataset/
+droneml_thermal_dataset_v2/
 processed_dataset/
 data/
 data/mineinsight/classification_v2/
@@ -72,3 +73,4 @@ wandb/
 FlightAltitude_*
 test*.py
 docs/
+.kilo

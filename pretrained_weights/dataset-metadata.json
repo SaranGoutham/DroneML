@@ -1,0 +1,10 @@
+{
+  "title": "DroneML MobileNetV3 Large ImageNet Weights",
+  "id": "bankapalliyashwanth/droneml-mobilenetv3-large-weights",
+  "description": "ImageNet pretrained MobileNetV3-Large 224x224 weights used for the DroneML thermal classification model.",
+  "licenses": [
+    {
+      "name": "Apache 2.0"
+    }
+  ]
+}
